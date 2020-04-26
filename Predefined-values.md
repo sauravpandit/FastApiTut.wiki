@@ -24,3 +24,4 @@ async def get_model(model_name: ModelName):
         return {"model_name": model_name, "message": "LeCNN all the images"}
     return {"model_name": model_name, "message": "Have some residuals"}
 ```
+Here model_name is path parameter and we have used an enum to represent that. This will help us to use the parameter type enum directly with code.
