@@ -66,7 +66,7 @@ When we are return enum is getting converted to value automatically.
 Passing path parameter in path variable is not a standard approach. But we can still achieve it in Fast API by using Starlette's internal tool.
 `/files/{file_path:path}`
 
-##Query Parameters
+## Query Parameters
 When you declare other function parameters that are not part of the path parameters, they are automatically interpreted as "query" parameters.
 
 ```python
@@ -79,4 +79,18 @@ fake_items_db = [{"item_name": "Foo"}, {"item_name": "Bar"}, {"item_name": "Baz"
 @app.get("/items/")
 async def read_item(skip: int = 0, limit: int = 10):
     return fake_items_db[skip : skip + limit]
+```
+## Optional parameters
+The same way, you can declare optional query parameters, by setting their default to None
+
+```python
+from fastapi import FastAPI
+
+app = FastAPI()
+# The parameter q in path will be optional
+@app.get("/items/{item_id}")
+async def read_item(item_id: str, q: str = None):
+    if q:
+        return {"item_id": item_id, "q": q}
+    return {"item_id": item_id}
 ```
