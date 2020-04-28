@@ -58,6 +58,25 @@ async def get_model(model_name: ModelName):
     if model_name.value == "lenet":
         return {"model_name": model_name, "message": "LeCNN all the images"}
     return {"model_name": model_name, "message": "Have some residuals"}
-```python
+```
 
 When we are return enum is getting converted to value automatically.
+
+## Path parameters containing paths
+Passing path parameter in path variable is not a standard approach. But we can still achieve it in Fast API by using Starlette's internal tool.
+`/files/{file_path:path}`
+
+##Query Parameters
+When you declare other function parameters that are not part of the path parameters, they are automatically interpreted as "query" parameters.
+
+```python
+from fastapi import FastAPI
+
+app = FastAPI()
+
+fake_items_db = [{"item_name": "Foo"}, {"item_name": "Bar"}, {"item_name": "Baz"}]
+#As we have not defined skip and limit in path so they will automatically appeared in query parameters
+@app.get("/items/")
+async def read_item(skip: int = 0, limit: int = 10):
+    return fake_items_db[skip : skip + limit]
+```
