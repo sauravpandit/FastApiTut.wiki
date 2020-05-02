@@ -14,7 +14,7 @@ FastAPI will recognize that the function parameters that match path parameters s
 
 # Query Parameters and String Validations
 FastAPI allows you to declare additional information and validation for your parameters. We are going to enforce that even though q is optional, whenever it is provided, it doesn't exceed a length of 50 characters.
-
+So, when you need to declare a value as required while using Query, you can use **...** as the first argument to the Query callable.
 ```python
 from fastapi import FastAPI, Query
 
