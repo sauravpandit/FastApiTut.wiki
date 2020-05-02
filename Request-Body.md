@@ -1,5 +1,13 @@
 When you need to send data from a client (let's say, a browser) to your API, you send it as a request body.
-A request body is data sent by the client to your API. A response body is the data your API sends to the client.
+A request body is data sent by the client to your API. A response body is the data your API sends to the client. Use pydantic to mode your data.
 
 > * You cannot send a request body using a GET operation (HTTP method).
-* To send data, you have to use one of: POST (the more common), PUT, DELETE or PATCH.
+> * To send data, you have to use one of: POST (the more common), PUT, DELETE or PATCH.
+
+# Parameter Resolution
+> * If the parameter is also declared in the path, it will be used as a path parameter.
+> * If the parameter is of a singular type (like int, float, str, bool, etc) it will be interpreted as a query parameter.
+> * If the parameter is declared to be of the type of a Pydantic model, it will be interpreted as a request body.
+
+# Request body + path parameters
+FastAPI will recognize that the function parameters that match path parameters should be taken from the path, and that function parameters that are declared to be Pydantic models should be taken from the request body.
