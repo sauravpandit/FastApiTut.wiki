@@ -11,3 +11,19 @@ A request body is data sent by the client to your API. A response body is the da
 
 # Request body + path parameters
 FastAPI will recognize that the function parameters that match path parameters should be taken from the path, and that function parameters that are declared to be Pydantic models should be taken from the request body.
+
+# Query Parameters and String Validations
+FastAPI allows you to declare additional information and validation for your parameters. We are going to enforce that even though q is optional, whenever it is provided, it doesn't exceed a length of 50 characters.
+
+```python
+from fastapi import FastAPI, Query
+
+app = FastAPI()
+
+@app.get("/items/")
+async def read_items(q: str = Query(None, max_length=50)):
+    results = {"items": [{"item_id": "Foo"}, {"item_id": "Bar"}]}
+    if q:
+        results.update({"q": q})
+    return results
+```
