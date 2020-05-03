@@ -165,9 +165,11 @@ async def read_items(
     return results
 ```
 ## Order the parameters as you need, tricks
+It doesn't matter for FastAPI. It will detect the parameters by their names, types and default declarations (Query, Path, etc), it doesn't care about the order.
+But if you want to maintain the order where parameter with default come first before non default.
 If you want to declare the q query parameter without a Query nor any default value, and the path parameter item_id using Path, and have them in a different order, Python has a little special syntax for that.
-**Pass *, as the first parameter of the function.**
-Python won't do anything with that *, but it will know that all the following parameters should be called as keyword arguments (key-value pairs), also known as kwargs. Even if they don't have a default value.
+**Pass \*, as the first parameter of the function.**
+Python won't do anything with that \*, but it will know that all the following parameters should be called as keyword arguments (key-value pairs), also known as kwargs. Even if they don't have a default value.
 
 ```python
 from fastapi import FastAPI, Path
