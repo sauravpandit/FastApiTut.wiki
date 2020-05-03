@@ -27,3 +27,19 @@ async def read_items(q: str = Query(None, max_length=50)):
         results.update({"q": q})
     return results
 ```
+
+## Query parameter list / multiple values
+When you define a query parameter explicitly with Query you can also declare it to receive a list of values, or said in other way, to receive multiple values.
+
+```python
+from typing import List
+
+from fastapi import FastAPI, Query
+
+app = FastAPI()
+
+@app.get("/items/")
+async def read_items(q: List[str] = Query(None)):
+    query_items = {"q": q}
+    return query_items
+```
