@@ -185,3 +185,58 @@ async def read_items(
         results.update({"q": q})
     return results
 ```
+
+## Multiple body parameters
+We can use multiple model for body parameter.
+
+```python
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+app = FastAPI()
+
+
+class Item(BaseModel):
+    name: str
+    description: str = None
+    price: float
+    tax: float = None
+
+class User(BaseModel):
+    username: str
+    full_name: str = None
+
+@app.put("/items/{item_id}")
+async def update_item(*, item_id: int, item: Item, user: User):
+    results = {"item_id": item_id, "item": item, "user": user}
+    return results
+```
+
+## Singular values in body
+The same way there is a Query and Path to define extra data for query and path parameters, FastAPI provides an equivalent Body.If you declare it as is, because it is a singular value, FastAPI will assume that it is a query parameter.
+But you can instruct FastAPI to treat it as another body key using Body
+
+```python
+from fastapi import Body, FastAPI
+from pydantic import BaseModel
+
+app = FastAPI()
+
+class Item(BaseModel):
+    name: str
+    description: str = None
+    price: float
+    tax: float = None
+
+class User(BaseModel):
+    username: str
+    full_name: str = None
+
+
+@app.put("/items/{item_id}")
+async def update_item(
+    *, item_id: int, item: Item, user: User, importance: int = Body(...)
+):
+    results = {"item_id": item_id, "item": item, "user": user, "importance": importance}
+    return results
+```
