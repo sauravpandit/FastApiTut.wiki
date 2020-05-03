@@ -25,6 +25,7 @@ async def update_item(*, item_id: int, item: Item = Body(..., embed=True)):
 With FastAPI, you can define, validate, document, and use arbitrarily deeply nested models.
 ## List fields
 ```python
+from typing import List
 from fastapi import FastAPI
 from pydantic import BaseModel
 
@@ -35,8 +36,7 @@ class Item(BaseModel):
     description: str = None
     price: float
     tax: float = None
-    tags: list = []
-
+    tags: List[str] = []
 
 @app.put("/items/{item_id}")
 async def update_item(*, item_id: int, item: Item):
