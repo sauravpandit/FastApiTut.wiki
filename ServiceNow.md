@@ -7,3 +7,5 @@ Content : Place to load application.
 Two common view list and form but many other views are also available.
 
 List : A list is a content page displaying zero or more records from the same table
+
+Form: Forms are for displaying values with field. Forms may contain sections which can be controlled by scripting. Sections appear at the bottom of the page with tabs. Form can views. A view is different appearance of same data. ServiceNow has a special view called the Self Service view. Self Service users do not require a ServiceNow license in order to see a record's form. Annotations have dark text on a colored background. Individual users can toggle annotations on and off.
