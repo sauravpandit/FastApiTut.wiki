@@ -9,3 +9,7 @@ Two common view list and form but many other views are also available.
 List : A list is a content page displaying zero or more records from the same table
 
 Form: Forms are for displaying values with field. Forms may contain sections which can be controlled by scripting. Sections appear at the bottom of the page with tabs. Form can views. A view is different appearance of same data. ServiceNow has a special view called the Self Service view. Self Service users do not require a ServiceNow license in order to see a record's form. Annotations have dark text on a colored background. Individual users can toggle annotations on and off.
+
+Guided App Creator and Studio are ServiceNow’s development environments for creating and modifying applications.
+
+Applications created in Guided App Creator or Studio are known as scoped applications. Scope uniquely identifies an application and its components. Application components are referred to as application files. Using scope prevents naming conflicts between application files from different applications. Scope also restricts or grants access to application files by other applications
