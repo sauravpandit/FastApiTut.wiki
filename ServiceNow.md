@@ -15,3 +15,5 @@ Guided App Creator and Studio are ServiceNow’s development environments for cr
 Applications created in Guided App Creator or Studio are known as scoped applications. Scope uniquely identifies an application and its components. Application components are referred to as application files. Using scope prevents naming conflicts between application files from different applications. Scope also restricts or grants access to application files by other applications.
 
 ## NeedIt Application
+
+ServiceNow's powerful platform allows developers to create cloud-native applications to rapidly add value to their organization.
