@@ -12,4 +12,6 @@ Form: Forms are for displaying values with field. Forms may contain sections whi
 
 Guided App Creator and Studio are ServiceNow’s development environments for creating and modifying applications.
 
-Applications created in Guided App Creator or Studio are known as scoped applications. Scope uniquely identifies an application and its components. Application components are referred to as application files. Using scope prevents naming conflicts between application files from different applications. Scope also restricts or grants access to application files by other applications
+Applications created in Guided App Creator or Studio are known as scoped applications. Scope uniquely identifies an application and its components. Application components are referred to as application files. Using scope prevents naming conflicts between application files from different applications. Scope also restricts or grants access to application files by other applications.
+
+## NeedIt Application
