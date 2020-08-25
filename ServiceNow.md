@@ -17,3 +17,16 @@ Applications created in Guided App Creator or Studio are known as scoped applica
 ## NeedIt Application
 
 ServiceNow's powerful platform allows developers to create cloud-native applications to rapidly add value to their organization.
+
+## Target the Right Applications
+ServiceNow is ideal for building business applications that:
+
+* Replace processes managed in spreadsheets and email
+* Modernize and improve departmental applications built on legacy platforms
+* Automate processes, particularly those with a request-fulfill pattern
+
+### At a minimum, plan the following:
+
+* Business Logic
+* User Interface (UI)
+* Data Model
