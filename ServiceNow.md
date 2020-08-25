@@ -31,4 +31,15 @@ ServiceNow is ideal for building business applications that:
 * User Interface (UI)
 * Data Model
 
-Some Key requ
+### Some Key requirements
+Service Requests for Human Resources, Facilities, Legal, and other departments have been managed by email, spreadsheets, and personal contact making them hard to track and report on
+
+### Desired Outcomes
+
+* A single location where employees can submit Service Requests for the Human Resources, Legal, Facilities, and other departments.
+* Accurate and timely completion of all tasks necessary to fulfill Service Requests; fewer missed deadlines.
+* Retire the spreadsheets currently used to manage requests.
+* Improve requestor satisfaction with process and request fulfillment.
+* Automation of as many steps as possible.
+
+> Scope uniquely identifies every application file, not just within a single ServiceNow instance, but in every instance around the world
