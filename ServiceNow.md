@@ -43,3 +43,21 @@ Service Requests for Human Resources, Facilities, Legal, and other departments h
 * Automation of as many steps as possible.
 
 > Scope uniquely identifies every application file, not just within a single ServiceNow instance, but in every instance around the world
+* Scope protects an application, its files, and its data from conflicts with other applications.
+* Scope determines which parts of an application are available for use by other applications in ServiceNow.
+* Scope allows developers to configure which parts of their application can be acted on by other applications.
+* Scope prevents work done in the main ServiceNow browser window (not in Studio) from becoming part of an application's files.
+
+### How is Scope Set?
+
+The scope value is set automatically by ServiceNow, whenever an application is created in Studio. The scope is constructed by concatenating 3 values:
+
+* x_
+* <value from the glide.appcreator.company.code system property>_
+* <first_10_characters_of_app_name>
+
+All scope names start with x_.
+
+The glide.appcreator.company.code system property is a unique value ServiceNow sets to identify a company's instances as belonging to the same company. Your Personal Developer Instance (PDI) will have a numerical glide.appcreator.company.code value, for example 27266.
+
+If you create an application called Hello World on your PDI, the scope would be similar to: x_27266_hello_worl
