@@ -61,3 +61,14 @@ All scope names start with x_.
 The **glide.appcreator.company.code** system property is a unique value ServiceNow sets to identify a company's instances as belonging to the same company. Your Personal Developer Instance (PDI) will have a numerical **glide.appcreator.company.code** value, for example 27266.
 
 If you create an application called Hello World on your PDI, the scope would be similar to: x_27266_hello_worl
+
+Extending an existing ServiceNow table means the new table inherits the parent table's columns as well as its business logic. The most commonly extended table is the Task table
+
+ServiceNow adds 6 fields to all tables, including those that do not extend an existing table:
+
+* Created by
+* Created
+* Sys ID
+* Updates
+* Updated by
+* Updated
