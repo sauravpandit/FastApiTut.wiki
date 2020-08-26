@@ -72,3 +72,5 @@ ServiceNow adds 6 fields to all tables, including those that do not extend an ex
 * Updates
 * Updated by
 * Updated
+
+It is common for there to be many modules for a single table
