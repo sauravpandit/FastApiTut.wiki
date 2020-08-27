@@ -73,4 +73,14 @@ ServiceNow adds 6 fields to all tables, including those that do not extend an ex
 * Updated by
 * Updated
 
-It is common for there to be many modules for a single table
+It is common for there to be many modules for a single table.
+
+All tables in ServiceNow have a default list and form. The fields that appear in the default layouts depend on whether or not the custom table has extended an existing table.
+
+To make your custom application look like a ServiceNow baseline application, there are a few conventions you may choose to follow:
+
+Field names are short and do not use acronyms even if the acronym is industry-standard: Configuration item and not CI
+Field names are one or two words: Short description and not Briefly describe what happened
+Only the first letter of the first word is capitalized in field names with multiple words: Contact type and not Contact Type
+
+Views are alternate form layouts for the same table. Why use a view? For example, application users may only need to see a subset of a record's fields, whereas application administrators need to see all of a record's fields.
