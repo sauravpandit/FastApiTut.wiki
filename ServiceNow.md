@@ -114,3 +114,15 @@ A Client Script executes client-side script logic when forms are:
 **onSubmit** : Client Scripts execute script logic when a form is submitted. Use onSubmit Client Scripts to validate field values. For example, if a user submits a Priority 1 record, the script can generate a confirmation dialog notifying the user that the executive staff are copied on all Priority 1 requests.
 
 > NOTE: The Type field has a fourth option: onCellEdit. The onCellEdit Client Script type is for lists rather than forms. onCellEdit Client Scripts are not addressed in this module.
+
+As with any script, the configuration tells the script when to execute. The Client Script configuration options are:
+
+* Name: Name of Client Script. Use a standard naming scheme to identify custom scripts.
+* Table: Table to which the script applies.
+* UI Type: Select whether the script executes for Desktop and Tablet or Mobile/Service Portal or All.
+* Type: Select when the script runs: onChange, onLoad, or onSubmit.
+* Field Name: Used only if the script responds to a field value change (onChange); name of the field to which the script applies.
+* Active: Controls whether the script is enabled. Inactive scripts do not execute.
+* Inherited: If selected, this script applies to the specified table and all tables that inherit from it. For example, a client script on the Task table will also apply to the Change, Incident, Problem and all other tables which extend Task.
+* Global: If Global is selected the script applies to all Views. If the Global field is not selected you must specify the View.
+* View: Specifies the View to which the script applies. The View field is visible when Global is not selected. A script can only act on fields that are part of the selected form View. If the View field is blank the script applies to the Default view.
