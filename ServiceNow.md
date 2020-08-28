@@ -137,3 +137,5 @@ When a user selects a record to load, the form and form layout are rendered firs
 * Write a message on a form or a field
 * Add fields to a choice list
 * Remove fields from a choice list
+
+The GlideForm methods are accessed through the global g_form object that is only available in client-side scripts
