@@ -84,3 +84,11 @@ Field names are one or two words: Short description and not Briefly describe wha
 Only the first letter of the first word is capitalized in field names with multiple words: Contact type and not Contact Type
 
 Views are alternate form layouts for the same table. Why use a view? For example, application users may only need to see a subset of a record's fields, whereas application administrators need to see all of a record's fields.
+
+All scripts, regardless of the script type, have two parts:
+
+Configuration: specifies when to execute the script logic
+Script: contains the script logic specifying what to do when the configuration criteria are met
+
+Use the GlideForm and GlideUser APIs in scripts
+Determine whether to use UI Policy scripts or Client Scripts
