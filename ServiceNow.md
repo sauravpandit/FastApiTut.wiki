@@ -126,3 +126,14 @@ As with any script, the configuration tells the script when to execute. The Clie
 * Inherited: If selected, this script applies to the specified table and all tables that inherit from it. For example, a client script on the Task table will also apply to the Change, Incident, Problem and all other tables which extend Task.
 * Global: If Global is selected the script applies to all Views. If the Global field is not selected you must specify the View.
 * View: Specifies the View to which the script applies. The View field is visible when Global is not selected. A script can only act on fields that are part of the selected form View. If the View field is blank the script applies to the Default view.
+
+When a user selects a record to load, the form and form layout are rendered first and then the fields are populated with values from the database. From the technical perspective, all field values are changed, from nothing to the record's values, when a form loads. The if statement in the template assumes that onChange Client scripts should not execute their script logic when a form loads. The onChange Client Script also stops execution if the newValue for a field is no value
+
+### The GlideForm client-side API provides methods for managing form and form fields including methods to:
+
+* Retrieve a field value on a form
+* Hide a field
+* Make a field read-only
+* Write a message on a form or a field
+* Add fields to a choice list
+* Remove fields from a choice list
