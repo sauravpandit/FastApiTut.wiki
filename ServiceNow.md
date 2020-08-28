@@ -92,3 +92,17 @@ Script: contains the script logic specifying what to do when the configuration c
 
 Use the GlideForm and GlideUser APIs in scripts
 Determine whether to use UI Policy scripts or Client Scripts
+
+things client-side scripts can do include
+* Place the cursor in a form field on form load
+* Generate alerts, confirmations, and messages
+* Populate a form field in response to another field's value
+* Highlight a form field
+* Validate form data
+* Modify choice list options
+* Hide/Show fields or sections
+
+A Client Script executes client-side script logic when forms are:
+Loaded
+Changed
+Submitted
