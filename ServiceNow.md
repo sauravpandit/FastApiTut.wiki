@@ -141,3 +141,10 @@ When a user selects a record to load, the form and form layout are rendered firs
 The GlideForm methods are accessed through the global g_form object that is only available in client-side scripts
 
 > NOTE: If you have annotations enabled, you will see an annotation: New client-scripts are run in strict mode, with direct DOM access disabled. Access to jQuery, prototype and the window object are likewise disabled. To disable this on a per-script basis, configure this form and add the "Isolate script" field. To disable this feature for all new globally-scoped client-side scripts set the system property "glide.script.block.client.globals" to false. The Client Scripts used in this module do not access the objects described in the annotation. You can ignore the message.
+
+### Like Client Scripts, UI Policies are client-side logic that governs form and form field behavior. Unlike Client Scripts, UI Policies do not always require scripting.
+
+### UI Policy Actions are client-side logic in a UI Policy used to set three field attributes:
+* Mandatory
+* Visible
+* Read only
