@@ -148,3 +148,5 @@ The GlideForm methods are accessed through the global g_form object that is only
 * Mandatory
 * Visible
 * Read only
+
+Write script logic inside the onCondition function which is automatically inserted in the scripting fields. The onCondition() function is called by the UI Policy at runtime.
